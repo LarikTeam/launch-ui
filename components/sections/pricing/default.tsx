@@ -1,5 +1,3 @@
-import { User, Users } from "lucide-react";
-
 import { cn } from "@/lib/utils";
 
 import { PricingColumn, PricingColumnProps } from "../../ui/pricing-column";
