@@ -94,8 +94,10 @@ const faqs = [
 
 function BrandMark() {
   return (
-    <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-blue-300/25 bg-blue-400/10 text-sm font-semibold tracking-tight text-blue-200">
-      N
+    <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-blue-300/25 bg-blue-400/10 text-blue-200">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-5 w-5">
+        <path d="M5 18V6l14 12V6" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
     </span>
   );
 }
@@ -183,9 +185,21 @@ export default function Home() {
             <a href="#process" className="text-sm text-slate-300 transition hover:text-white">How we work</a>
             <a href="#faq" className="text-sm text-slate-300 transition hover:text-white">FAQs</a>
           </nav>
+          <div className="flex items-center gap-3">
+          <details className="relative md:hidden">
+            <summary className="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-lg border border-white/15 text-slate-200" aria-label="Open navigation">
+              <span className="text-lg leading-none">☰</span>
+            </summary>
+            <nav className="absolute right-0 top-12 grid min-w-44 gap-1 rounded-xl border border-white/10 bg-[#0c1729] p-2 shadow-2xl" aria-label="Mobile navigation">
+              <a href="#services" className="rounded-lg px-3 py-2.5 text-sm text-slate-200 hover:bg-white/[0.06]">What we do</a>
+              <a href="#process" className="rounded-lg px-3 py-2.5 text-sm text-slate-200 hover:bg-white/[0.06]">How we work</a>
+              <a href="#faq" className="rounded-lg px-3 py-2.5 text-sm text-slate-200 hover:bg-white/[0.06]">FAQs</a>
+            </nav>
+          </details>
           <a href={emailLink} className="inline-flex items-center gap-2 rounded-lg bg-blue-500 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-950/30 transition hover:bg-blue-400">
             Let&apos;s talk <ArrowUpRight size={16} />
           </a>
+          </div>
         </div>
       </header>
 
