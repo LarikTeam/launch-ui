@@ -209,13 +209,13 @@ export default function Home() {
           <div className="relative z-10 max-w-2xl">
             <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-blue-300/20 bg-blue-300/[0.07] px-3.5 py-2 text-[11px] font-semibold tracking-[0.16em] text-blue-200">
               <span className="h-1.5 w-1.5 rounded-full bg-blue-300" />
-              AUTOMATION &amp; INTEGRATIONS
+              AUTOMATION FOR MARKETING &amp; SERVICE TEAMS
             </div>
             <h1 className="text-[clamp(2.8rem,6vw,5.35rem)] font-semibold leading-[1.04] tracking-[-0.055em] text-white">
-              Your best people shouldn&apos;t be doing work <span className="text-blue-300">software can handle.</span>
+              Keep client work moving. <span className="text-blue-300">Let repetitive work run itself.</span>
             </h1>
             <p className="mt-7 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
-              Nahmaa connects your tools and streamlines the repetitive work behind your business—so your team can spend more time moving clients and projects forward.
+              We help marketing agencies connect the tools behind lead capture, client onboarding, reporting, and delivery—so your team spends less time chasing updates and more time doing work clients value.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a href={emailLink} className="inline-flex items-center justify-center gap-2 rounded-lg bg-blue-500 px-5 py-3.5 text-sm font-semibold text-white shadow-xl shadow-blue-950/30 transition hover:-translate-y-0.5 hover:bg-blue-400">
@@ -226,7 +226,7 @@ export default function Home() {
               </a>
             </div>
             <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs text-slate-400">
-              <span className="inline-flex items-center gap-2"><Check size={14} className="text-blue-300" /> Built around your existing tools</span>
+              <span className="inline-flex items-center gap-2"><Check size={14} className="text-blue-300" /> Built around your agency&apos;s existing tools</span>
               <span className="inline-flex items-center gap-2"><Check size={14} className="text-blue-300" /> Practical, carefully tested workflows</span>
             </div>
           </div>
@@ -255,7 +255,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl">
           <div className="max-w-2xl">
             <SectionLabel>What we do</SectionLabel>
-            <h2 className="text-3xl font-semibold tracking-tight text-white sm:text-5xl">Make your systems work like a team.</h2>
+            <h2 className="text-3xl font-semibold tracking-tight text-white sm:text-5xl">Make your agency systems work like a team.</h2>
             <p className="mt-5 text-base leading-7 text-slate-400">We focus on the gaps between the tools you already use—and the repetitive tasks that quietly consume your team&apos;s time.</p>
           </div>
           <div className="mt-14 grid gap-4 lg:grid-cols-3">
