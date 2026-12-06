@@ -1,5 +1,5 @@
 import {
-  ArrowDownRight, ArrowRight, ArrowUpRight, Bot, Check, ChevronDown,
+  ArrowDown, ArrowDownRight, ArrowRight, ArrowUpLeft, ArrowUpRight, Bot, Check, ChevronDown,
   FileText, GitBranch, Inbox, Layers3, Mail, MessageSquare, Network,
   ShieldCheck, Sparkles, Workflow, Zap,
 } from "lucide-react";
