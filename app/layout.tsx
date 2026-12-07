@@ -1,6 +1,6 @@
 import "@/app/globals.css";
 import type { Metadata } from "next";
-import { onest, plexMono } from "@/lib/fonts";
+import { dmSans, instrumentSerif, plexMono } from "@/lib/fonts";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
@@ -13,5 +13,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" style={{ colorScheme: "light" }}><body className={onest.variable + " " + plexMono.variable + " bg-background font-sans antialiased"}>{children}</body></html>;
+  return <html lang="en" style={{ colorScheme: "light" }}><body className={dmSans.variable + " " + instrumentSerif.variable + " " + plexMono.variable + " bg-background font-sans antialiased"}>{children}</body></html>;
 }
